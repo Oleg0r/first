@@ -1,0 +1,33 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота 7, завдання 1</title>
+</head>
+<body>
+<h2>Завдання 1. Форма з усіма елементами</h2>
+<form action="thanks.htm" method="get" target="_blank">
+Прізвище, ім'я: <input type="text" name="fio" size="30" maxlength="40"><br><br>
+Пароль: <input type="password" name="pass" size="10" maxlength="12"><br><br>
+Стать:
+<input type="radio" name="sex" value="m" checked>Чоловіча
+<input type="radio" name="sex" value="f">Жіноча<br><br>
+Курс:
+<select name="curs" size="1">
+  <option value="1" selected>Перший</option>
+  <option value="2">Другий</option>
+  <option value="3">Третій</option>
+  <option value="4">Четвертий</option>
+</select><br><br>
+Знаю мови:<br>
+<input type="checkbox" name="lang" value="html" checked> HTML<br>
+<input type="checkbox" name="lang" value="js"> JavaScript<br>
+<input type="checkbox" name="lang" value="xml"> XML<br><br>
+Адреса:<br>
+<textarea name="address" cols="30" rows="3" wrap="virtual"></textarea><br><br>
+Фото: <input type="file" name="photo" size="40" accept="image/*"><br><br>
+<input type="button" value="Поточна дата" onclick="alert(Date());">
+<input type="reset" value="Очистити форму">
+<input type="submit" value="Відіслати дані">
+</form>
+</body>
+</html>
